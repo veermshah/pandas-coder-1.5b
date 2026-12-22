@@ -1,5 +1,9 @@
 # pandas-coder-1.5b
 
+[![pandas-coder-1.5b demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 24-second demo](media/demo.mp4)
+
 Fine-tune a small code model to translate natural language into **pandas** code, and
 score it by **execution accuracy** — run the predicted code against a DataFrame and
 compare its result to the gold result, rather than matching strings.
